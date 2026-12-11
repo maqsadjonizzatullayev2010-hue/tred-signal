@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>AI Trading Signal & Market Analysis</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>AI Trading Signal & Market Analysis</h1>
+  <nav id="pairs"></nav>
+  <nav id="timeframes"></nav>
+  <main>
+    <section><div id="chart"></div></section>
+    <section>
+      <button id="refresh">Re-analyze</button> <small id="status"></small>
+      <div id="panel"></div>
+    </section>
+  </main>
+  <small>Educational tool, not financial advice. The rules are not backtested. Confidence measures indicator agreement, not the chance of winning.</small>
+  <script src="https://s3.tradingview.com/tv.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
